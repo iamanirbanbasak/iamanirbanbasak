@@ -28,7 +28,7 @@
 Name:       Anirban Basak
 Role:       Design Engineer · UI/UX, AI products, frontend
 Building:   Warden AI Labs, the crash-test lab for AI agents
-Works for:       Switch Digits (agency) / LearnXAi (AI education)
+Works for:  Switch Digits (agency) / LearnXAi (AI education)
 Based:      Kolkata, India
 Studied:    B.Tech CST, UEM Kolkata, class of 2026
 Community:  GDG on Campus Lead / TEDxUEM / Friends of Figma
