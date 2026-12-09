@@ -46,7 +46,7 @@ Community:  GDG on Campus Lead / TEDxUEM / Friends of Figma
                          └────────┬─────────┘
         ┌──────────────────┬──────┴───────────┬──────────────────┐
 ┌───────┴────────┐ ┌───────┴────────┐ ┌───────┴────────┐ ┌───────┴────────┐
-│ WARDEN AI LABS │ │ SWITCH DIGITS  │ │    LEARNXAI    │ │   HACK / LAB   │
+│ WARDEN AI LABS │ │ @SWITCH DIGITS │ │    LEARNXAI    │ │   HACK / LAB   │
 └───────┬────────┘ └───────┬────────┘ └───────┬────────┘ └───────┬────────┘
   ├─ Crucible        ├─ client sites    ├─ AI for Everyone ├─ HH Goa RAG
   ├─ agent_mesh      ├─ com_platform    ├─ course decks    ├─ FaceChain
@@ -120,7 +120,7 @@ NOW  ─── Warden, full time  ●
 | Role | Where | What | |
 |:--|:--|:--|:-:|
 | **Founder** | Warden AI Labs | Agent reliability + compliance testing, pre-deployment | `NOW` |
-| **Founder** | Switch Digits | Design and development agency: web, brand, growth | `NOW` |
+| **Design Engineer** | Switch Digits | Web, brand and growth work for agency clients | `NOW` |
 | **Founder** | LearnXAi | AI courses for everyone, AI products next | `NOW` |
 | **Lead** | GDG on Campus, UEM Kolkata | Developer community, events, workshops | `LEAD` |
 | **Organizer** | TEDxUEM Kolkata | Event production and design | `ORG` |
