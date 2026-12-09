@@ -25,13 +25,13 @@
 ### `01` / WHOAMI
 
 ```yaml
-name:       Anirban Basak
-role:       Design Engineer · UI/UX, AI products, frontend
-building:   Warden AI Labs, the crash-test lab for AI agents
-runs:       Switch Digits (agency) / LearnXAi (AI education)
-based:      Kolkata, India
-studied:    B.Tech CST, UEM Kolkata, class of 2026
-community:  GDG on Campus Lead / TEDxUEM / Friends of Figma
+Name:       Anirban Basak
+Role:       Design Engineer · UI/UX, AI products, frontend
+Building:   Warden AI Labs, the crash-test lab for AI agents
+Works for:       Switch Digits (agency) / LearnXAi (AI education)
+Based:      Kolkata, India
+Studied:    B.Tech CST, UEM Kolkata, class of 2026
+Community:  GDG on Campus Lead / TEDxUEM / Friends of Figma
 ```
 
 > I design the interface, then ship the system behind it.
